@@ -1,8 +1,30 @@
-# Gifted Mind Cyber Cafe Platform — Website Only
+# Masifa Community Grammar School Alumni
 
-A mobile-friendly customer-support website. Customers can create an account, sign in, and chat privately with Gifted Mind. The owner has a private inbox to read and reply to customer messages.
+A separate React + Vite + Supabase alumni community starter. It uses a premium green-and-gold theme and contains no school photographs.
 
-Business contact: +234 905 973 1754  
-Owner/admin email: roqeebayomideazeez476@gmail.com
+## Included
+- Open member registration and login
+- Member profiles with graduation year
+- Alumni directory
+- Community feed and posting
+- Like button
+- Events placeholder
 
-Read `SETUP.md` to connect Supabase and publish the website. This package contains website source files only; it does not include an Android app or APK.
+## Connect the backend
+1. Create a **new Supabase project** for Masifa Alumni. Keep the Gifted Mind Cyber Cafe project separate.
+2. In the new project's SQL Editor, run `supabase/schema.sql`.
+3. Copy `.env.example` to `.env`.
+4. Put the new project's Project URL in `VITE_SUPABASE_URL`.
+5. Put its publishable key (or legacy anon key) in `VITE_SUPABASE_ANON_KEY`.
+6. Install and run:
+   - `npm install`
+   - `npm run dev`
+7. For Netlify, add the same two environment variables in Site configuration → Environment variables, then deploy.
+
+Never put a Supabase secret/service-role key in frontend code or a VITE_ variable.
+
+## Email confirmation
+Supabase Auth email confirmation settings control whether a new member must verify their email before the first login. To allow immediate access, turn off email confirmations in the new project's Authentication settings. Consider spam and fake accounts before doing so.
+
+## Current scope
+Private direct messages, comments, event publishing and admin roles are not wired up in this first starter yet; the interface/data foundation can be expanded next.
